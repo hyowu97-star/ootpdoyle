@@ -1,0 +1,10 @@
+{
+  "name": "KBO OOTP Lite",
+  "short_name": "KBO Lite",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "description": "KBO mobile franchise simulation prototype",
+  "icons": []
+}
